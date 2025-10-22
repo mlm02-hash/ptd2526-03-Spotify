@@ -1,0 +1,39 @@
+body {
+    background-color: black;
+}
+
+.spoti{
+
+    /* padding-left: 50px; */
+    color: rgb(255, 253, 205);
+    /* padding-right: 50px; */
+
+}
+
+table {
+    border: 1px solid rgb(14, 30 , 35 );
+    width: 80%;
+    margin-left: auto;
+       margin-right: auto;
+}
+.playlist{
+    background-color: green;
+}
+
+.col1 {
+    width: 20px;
+}
+
+.col2 {
+    width: 300px;
+}
+img{
+    float: left;
+    margin-right: 20px;
+}
+.col3, .col4, .col5{
+    width: 200px;
+    text-align: center;
+    
+}
+
